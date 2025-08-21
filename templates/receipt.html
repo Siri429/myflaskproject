@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SHIVA MULTISPECIALITY HOSPITAL - Appointment Receipt</title>
+   
+</head>
+<style>
+    
+</style>
+<body>
+
+    <div class="receipt-container">
+        <h2>APPOINTMENT RECEIPT</h2>
+        <h3>SHIVA MULTISPECIALITY HOSPITAL</h3>
+        <h4>Appointment Successful!</h4>
+
+        <p><strong>Name:</strong> {{ name }}</p>
+        <p><strong>Age:</strong> {{ age }}</p>
+        <p><strong>Weight:</strong> {{ weight }}</p>
+        <p><strong>Blood Group:</strong> {{ blood_group }}</p>
+        <p><strong>Doctor:</strong> {{ doctor }}</p>
+        <p><strong>registered_Date:</strong> {{ registered_date }}</p>
+        <p><strong>appointment_date:</strong>{{day}} .{{month}} .{{year}}</p>
+        
+
+        {% if time_slots %}
+            <p><strong>Time Slot:</strong> {{ time_slots[0] }}</p>
+        {% else %}
+            <p><strong>Time Slot:</strong> Not assigned</p>
+        {% endif %}
+
+        <hr>
+        <p>Thank you for booking your appointment!</p>
+    </div>
+
+</body>
+</html>
